@@ -1,0 +1,4 @@
+scenario,status,total_cost,demand_multiplier,fuel_cost_multiplier,open_dcs
+baseline,Optimal,41432.0,1.0,1.0,1.0
+demand_+20,Optimal,47638.399999999994,1.2,1.0,1.0
+fuel_+30,Optimal,49361.600000000006,1.0,1.3,1.0
